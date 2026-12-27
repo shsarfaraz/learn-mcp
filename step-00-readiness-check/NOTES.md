@@ -1,74 +1,79 @@
-Step 00 – Readiness Check
 
-Learner Progress
+# Step 00 - Readiness Check
 
-1\. Git and GitHub
+## Tool versions (27 December 2026)
 
-Fork: https://github.com/shsarfaraz/learn-mcp
+| Tool | Version |
+| --- | --- |
+| Node.js | v26.15.1 |
+| npm | 11.21.3 |
+| Git | 2.56.1.windows.2 |
+| Cloudflare CLI (cf) | 1.4.0 |
 
-Original repository: https://github.com/panaversity/learn-mcp
+## Check results
 
-Verified origin and upstream remotes.
+| Check | Passed? | What I read |
+| --- | --- | --- |
+| 1. Git and GitHub | Partial | Step 00 README - Git/GitHub section |
+| 2. Terminal | Partial | Step 00 README - Terminal section |
+| 3. Reading TypeScript | Yes | Step 00 README - TypeScript section |
+| 4. HTTP, JSON and APIs | Yes | Step 00 README - HTTP/API section |
+| 5. SQL basics | Yes | Step 00 README - SQL section |
+| 6. Keeping secrets safe | Yes | Step 00 README - Secrets section |
+| 7. Working with Claude in a Claude project | No, in progress | Step 00 README - Claude Project section |
 
-Ran git status successfully.
+## Learner progress
 
-GitHub Desktop commit, tag and push verification: Pending.
+### 1. Git and GitHub
 
-2\. Terminal
+- Fork: https://github.com/shsarfaraz/learn-mcp
+- Original repository: https://github.com/panaversity/learn-mcp
+- Verified origin and upstream remotes, and ran `git status`.
+- Committed and pushed an earlier version of NOTES.md using the CLI.
+- Verified that commit in GitHub Desktop History.
+- Pending: commit, tag (`step-00-done`) and push using GitHub Desktop.
 
-Node.js, npm, Git and Cloudflare CLI versions checked.
+### 2. Terminal
 
-Project directory navigation tested.
+- Ran the version commands for Node.js, npm, Git and cf (`npx cf --version`).
+- Navigated project directories using CMD and PowerShell.
+- CMD: `set STOCKROOM_ENV=dev`, then `echo %STOCKROOM_ENV%`.
+- PowerShell: `$env:STOCKROOM_ENV = "dev"` printed `dev`; a new independent window printed nothing.
+- Open: Step 00 asks for Node.js 24 LTS (24.22.1 or later). I have v26.15.1.
 
-Environment variable STOCKROOM\_ENV tested in CMD.
+### 3. Reading TypeScript
 
-Verified that a new CMD session does not inherit a variable set with CMD's set command.
+- Completed the `checkStock` quiz: 3/3.
+- Practised function types, Zod validation, async/await and HTTP error handling.
 
-3\. Reading TypeScript
+### 4. HTTP, JSON and APIs
 
-Completed introductory checkStock quiz.
+- Ran `curl.exe -i https://api.github.com/repos/panaversity/learn-mcp`.
+- An earlier request returned 403 (rate limit). A retry returned 200 OK.
+- `Content-Type: application/json; charset=utf-8`
+- `default_branch`: `main`
+- A repository that does not exist returns 404 Not Found.
 
-Score: 3/3.
+### 5. SQL basics
 
-4\. HTTP, JSON and APIs
+- Official JOIN, WHERE and GROUP BY test: 3/3 (Karachi Foods, 500).
+- Primary key: `customers.id`. Foreign key: `orders.customer_id`.
 
-Practised API concepts, JSON data types, HTTP GET and HTTP 404.
+### 6. Keeping secrets safe
 
-Official curl test: Pending.
+- Verified the `.dev.vars` and `.env` entries in `.gitignore`.
+- Official test: 3/4 on the first try. Corrected the production command to `cf workers secrets update NEON_URL`.
+- `.gitignore` does not remove an already committed secret. Rotate the key first.
 
-5\. SQL Basics
+### 7. Working with Claude in a Claude project
 
-Practised WHERE, INSERT, UPDATE and DELETE.
+- Done: created the project and saved instructions (never commit or push; ask before modifying files or settings).
+- Pending: local repository connection, GitHub fork connection, bootcamp skills installation, `work-checker` and `practice-questions` self-tests, permission and plan verification.
 
-Official JOIN, GROUP BY, primary key and foreign key test: Pending.
+## Reflection
 
-6\. Keeping Secrets Safe
+**What I learned:** Git and GitHub basics, terminal commands, environment variables, TypeScript fundamentals, HTTP and JSON, basic SQL and secrets management. I also learned how to set Claude project instructions that protect my repository.
 
-Understood that secrets must not be committed to GitHub.
+**What was hard:** The difference between PowerShell and CMD, especially how environment variables are set and read.
 
-.env and .gitignore concepts discussed.
-
-Official .gitignore and .dev.vars checks: Pending.
-
-7\. Working with Claude
-
-Pending.
-
-Reflection
-
-What I learned: Git basics, terminal commands, TypeScript, APIs and SQL fundamentals.
-
-What was hard: Understanding the difference between PowerShell and CMD.
-
-What I will learn next: Practical MCP development and secure configuration.
-
-Submission Evidence
-
-claude.png: Pending
-
-chatgpt.png: Pending
-
-Commit: Pending
-
-Tag: Pending
-
+**What I will learn next:** Finish the Claude project setup, verify the bootcamp skills, complete the GitHub Desktop commit and tag, and start practical MCP development.
